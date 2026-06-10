@@ -1,3 +1,5 @@
+<img width="635" height="357" alt="Repayment" src="https://github.com/user-attachments/assets/8d1b5275-963f-4d9a-ae21-ac430dd6f125" />
+<img width="639" height="359" alt="SSSS 1" src="https://github.com/user-attachments/assets/1b312a55-8db4-4ff4-9811-4990ca44836c" />
 # Bank-Loan-Analysis
 # FinTrust Microfinance Bank — Loan Analysis & Business Performance Review
 
